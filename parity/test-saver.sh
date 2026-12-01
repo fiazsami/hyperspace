@@ -2,7 +2,7 @@
 # The installed saver, at any commit, measured where users run it.
 #
 # install <ref>   builds <ref>'s saver renamed "Hyperspace Metal"
-#                 (com.reallyslick.HyperspaceMetal, class HyperspaceMetalView),
+#                 (com.reflecdev.HyperspaceMetal, class HyperspaceMetalView),
 #                 so it installs beside the user's own Hyperspace and never in
 #                 its place; backs up the copy it replaces, installs, and
 #                 restarts legacyScreenSaver so the next run loads it.
@@ -54,7 +54,7 @@ install)
         grep -v '#import "HyperspaceView.h"' | grep -vE '^[^:]+:[0-9]+:[[:space:]]*(//|/?\*)')
     [ -z "$left" ] || { echo "code still names HyperspaceView after the rename:" >&2; echo "$left" >&2; exit 2; }
     (cd "$src" && xcodebuild -project Hyperspace.xcodeproj -target Hyperspace -configuration Release \
-        SYMROOT="$src/sym" OBJROOT="$src/obj" "PRODUCT_NAME=$NAME" PRODUCT_BUNDLE_IDENTIFIER=com.reallyslick.HyperspaceMetal \
+        SYMROOT="$src/sym" OBJROOT="$src/obj" "PRODUCT_NAME=$NAME" PRODUCT_BUNDLE_IDENTIFIER=com.reflecdev.HyperspaceMetal \
         build > "$src/build.log" 2>&1) || { echo "build failed: $src/build.log" >&2; exit 2; }
     built="$src/sym/Release/$NAME.saver"
     # This tree's check, against that commit's shaders: an older commit has none.
@@ -62,8 +62,8 @@ install)
     [ "$(plutil -extract NSPrincipalClass raw "$built/Contents/Info.plist")" = HyperspaceMetalView ] ||
         { echo "the built bundle's class is not HyperspaceMetalView" >&2; exit 2; }
     # Settings are kept by bundle id: the user's own id would share theirs.
-    [ "$(plutil -extract CFBundleIdentifier raw "$built/Contents/Info.plist")" = com.reallyslick.HyperspaceMetal ] ||
-        { echo "the built bundle's id is not com.reallyslick.HyperspaceMetal" >&2; exit 2; }
+    [ "$(plutil -extract CFBundleIdentifier raw "$built/Contents/Info.plist")" = com.reflecdev.HyperspaceMetal ] ||
+        { echo "the built bundle's id is not com.reflecdev.HyperspaceMetal" >&2; exit 2; }
     # restore goes back to what was there before the first install since the
     # last restore: that install backs it up (or records "none") before
     # touching it, and later installs leave the record alone.

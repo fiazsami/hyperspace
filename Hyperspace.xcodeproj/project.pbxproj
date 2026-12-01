@@ -750,7 +750,7 @@
 				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)";
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = "$(HOME)/Library/Screen Savers";
-				PRODUCT_BUNDLE_IDENTIFIER = com.reallyslick.Hyperspace;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reflecdev.Hyperspace;
 				PRODUCT_NAME = Hyperspace;
 				SDKROOT = macosx;
 				WRAPPER_EXTENSION = saver;
@@ -777,7 +777,7 @@
 				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)";
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = "$(HOME)/Library/Screen Savers";
-				PRODUCT_BUNDLE_IDENTIFIER = com.reallyslick.Hyperspace;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reflecdev.Hyperspace;
 				PRODUCT_NAME = Hyperspace;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
@@ -889,7 +889,7 @@
 				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)";
 				INFOPLIST_FILE = App/AppInfo.plist;
 				INSTALL_PATH = "$(HOME)/Applications";
-				PRODUCT_BUNDLE_IDENTIFIER = com.reallyslick.HyperspaceApp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reflecdev.HyperspaceApp;
 				PRODUCT_NAME = Hyperspace;
 				SDKROOT = macosx;
 			};
@@ -916,7 +916,7 @@
 				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)";
 				INFOPLIST_FILE = App/AppInfo.plist;
 				INSTALL_PATH = "$(HOME)/Applications";
-				PRODUCT_BUNDLE_IDENTIFIER = com.reallyslick.HyperspaceApp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reflecdev.HyperspaceApp;
 				PRODUCT_NAME = Hyperspace;
 				SDKROOT = macosx;
 			};

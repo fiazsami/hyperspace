@@ -527,7 +527,7 @@ compositing. `parity/test-saver.sh profile` measures those where users run the
 saver: it waits for "Hyperspace Metal" to run full-screen, then reports the
 saver's and WindowServer's CPU, where the saver's CPU goes, and each process's
 GPU busy time from a Metal System Trace (`parity/saverprofile.py`). It
-installs only the renamed test copy (`com.reallyslick.HyperspaceMetal`), never
+installs only the renamed test copy (`com.reflecdev.HyperspaceMetal`), never
 over the user's own Hyperspace, and backs up the copy it replaces.
 
 **Look** is six shots of each pass through `parity --compare-look`, which
